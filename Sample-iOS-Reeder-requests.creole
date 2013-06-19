@@ -13,3 +13,15 @@ NestedMultiDict([(u'api', u''), (u'items', u''), (u'since_id', u'233'), ('api_ke
 NestedMultiDict([(u'api', u''), (u'items', u''), (u'since_id', u'234'), ('api_key', u'3e36e4f3f76197a30ff4eb0855b4b9dc')])
 NestedMultiDict([(u'api', u''), (u'items', u''), (u'since_id', u'235'), ('api_key', u'3e36e4f3f76197a30ff4eb0855b4b9dc')])
 }}}
+
+=== Mark as read
+{{{
+NestedMultiDict([(u'api', u''), ('id', u'234'), ('as', u'read'), ('mark', u'item'), ('api_key', u'3e36e4f3f76197a30ff4eb0855b4b9dc')])
+2013-06-19 01:24:08 DEBUG: marked entry 234 as read
+}}}
+
+=== Mark as saved
+{{{
+NestedMultiDict([(u'api', u''), ('id', u'158'), ('as', u'saved'), ('mark', u'item'), ('api_key', u'3e36e4f3f76197a30ff4eb0855b4b9dc')])
+2013-06-19 01:26:16 DEBUG: marked entry 158 as saved
+}}}
