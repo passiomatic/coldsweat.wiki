@@ -27,4 +27,6 @@ NestedMultiDict([(u'api', u''), ('id', u'158'), ('as', u'saved'), ('mark', u'ite
 }}}
 
 === Mark feed as read
+{{{
 NestedMultiDict([(u'api', u''), ('id', u'11'), ('as', u'read'), ('before', u'1371632821'), ('mark', u'feed'), ('api_key', u'3e36e4f3f76197a30ff4eb0855b4b9dc')])
+}}}
