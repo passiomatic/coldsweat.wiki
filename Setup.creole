@@ -1,0 +1,41 @@
+== Install dependencies
+
+Coldsweat uses various third-party packages:
+
+* Feedparser
+* Peewee, an object-relational mapper 
+* Requests
+* WebOb
+* Tempita, HTML templating
+* [[Flup|https://pypi.python.org/pypi/flup]], FastCGI support (optional)
+* [[Mysql-python|https://pypi.python.org/pypi/MySQL-python]]  (optional)
+
+If you don't have the {{{pip}}} utility first install it with:
+{{{
+easy_install pip
+}}}
+
+Then install all the mandatory dependencies by typing:
+{{{
+pip install -r requirements.txt
+}}}
+
+== Import and fetch feeds
+
+Currently there is a really naive {{{import_feeds.py}}} script which expects to load an OPML {{{subscriptions.xml}}} file from the same directory. By default the script will create the {{{data/coldsweat.db}}} database using Sqlite as engine. After imported all the feeds you can start a refresh by running the {{{refresh_feeds.py}}} file.
+
+You can configure Coldsweat by tweaking the {{{etc/config}}} file.
+
+== Web views
+
+Except from the Fever API (see below) the current version of Coldsweat doesn't have any functionality exposed via web browser.
+
+== Fever API endpoint
+
+Every Coldsweat installation has a Fever API endpoint. Suppose you have installed Coldsweat under the {{{coldsweat}}} directory on you local web server the endpoint will be:
+
+{{{
+http://localhost/coldsweat/fever
+}}}
+
+
