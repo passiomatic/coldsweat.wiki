@@ -1,0 +1,64 @@
+After various attempts I've found out that the preferred method to deploy Coldsweat on the shared-hosting provider Dreamhost is the so-called Passenger solution.
+
+Luckily there's quite a lot of documentation on how to do it. In this document I'll go through the basic steps and give some pointers to let you explore the matter further.
+
+== Installing you own version of Python
+This is not required anymore since in the past months Dreamhost updated Python to version 2.6.x on its servers. 
+
+Still you will need to download and installs the Coldsweat dependencies and it is probably easier to have them under the same ~/local directory. The procedure it is pretty straightforward and it is described in  [[Install Python 2.7 on DreamHost|http://www.ricksresources.com/2012/07/install-python-27-dreamhost/]] and in the [[Dreamhost wiki itself|http://wiki.dreamhost.com/Python#Building_a_custom_version_of_Python]]. 
+
+Using Virtualenv is other option, but it is not really strictly required to run Coldsweat.
+
+== Creating a domain
+Using Passenger implies that you have a domain (or a subdomain) to dedicate to a single Coldsweat installation. A lot of details are covered in [[Python WSGI Apps on DreamHost Shared Hosting|http://www.ricksresources.com/2012/07/writing-wsgi-apps-on-dreamhost-shared-hosting/]]
+
+
+== The Passenger script
+Hehe's the script you will need to upload to your domain. It **must** be called {{{passenger_wsgi.py}}}. Dreamhost Passeger machinery would later import this script as a regular Python module, so it hasn't be an executable or having special file permissions.
+
+{{{
+import sys, os
+INTERP = "/home/username/local/bin/python"
+# INTERP is present twice so that the new python interpreter knows the actual executable path
+if sys.executable != INTERP: os.execl(INTERP, INTERP, *sys.argv)
+
+sys.path.append('/home/username/coldsweat.yourdomain.com')
+from coldsweat.app import ExceptionMiddleware, ColdsweatApp
+application = ExceptionMiddleware(ColdsweatApp())
+}}}
+
+Where {{{username}}} is your Dreamhost user name.
+
+== Upload Coldsweat files
+You can upload — or git clone — the Coldsweat files to your domain. You'll end up having something like this in the domain root directory:
+
+{{{
+-rw-r--r--  1 username groupid  1097 Jul  2 11:24 LICENSE.md
+-rw-r--r--  1 username groupid  1448 Jul  2 11:24 README.md
+drwxr-xr-x  4 username groupid  4096 Jul  2 11:24 coldsweat
+drwxr-xr-x  2 username groupid   104 Jul  3 11:24 data
+drwxr-xr-x  2 username groupid    35 Jul  2 11:24 docs
+drwxr-xr-x  2 username groupid    45 Jul  2 11:24 etc
+-rw-r--r--  1 username groupid   712 Jul  2 11:24 import_feeds.py
+-rw-r--r--  1 username groupid   617 Jul  2 11:24 passenger_wsgi.py
+drwxr-xr-x  2 username groupid    35 Jul  2 11:13 public
+-rwxr-xr-x  1 username groupid   363 Jul  3 11:24 refresh_feeds.py
+drwxr-xr-x  6 username groupid   131 Jul  2 11:24 static
+drwxrwxr-x  2 username groupid    32 Jul  2 11:29 tmp
+}}}
+
+
+== That strange tmp/restart.txt file
+@@TODO
+
+== Serving static files
+Coldsweat {{{static}}} will our public directory. So, first move or delete the preexisting {{{public}}} directory, then create a symbolic link pointing to {{{static}}}:
+
+{{{
+ln -s /static public
+}}}
+
+
+== References
+* [[Install Python 2.7 on DreamHost|http://www.ricksresources.com/2012/07/install-python-27-dreamhost/]]
+* [[Python WSGI Apps on DreamHost Shared Hosting|http://www.ricksresources.com/2012/07/writing-wsgi-apps-on-dreamhost-shared-hosting/]]
