@@ -22,20 +22,41 @@ pip install -r requirements.txt
 
 == Import and fetch feeds
 
-Currently there is a really naive {{{import_feeds.py}}} script which expects to load an OPML {{{subscriptions.xml}}} file from the same directory. By default the script will create the {{{data/coldsweat.db}}} database using Sqlite as engine. After imported all the feeds you can start a refresh by running the {{{refresh_feeds.py}}} file.
+Currently there is a really naive {{{import_feeds.py}}} script which expects to load an OPML {{{subscriptions.xml}}} file from the same directory. The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds.
+
+By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. After  the feeds has been imported you can start a refresh by running the {{{refresh_feeds.py}}} file.
 
 You can configure Coldsweat by tweaking the {{{etc/config}}} file.
 
 == Web views
 
-Except from the Fever API (see below) the current version of Coldsweat doesn't have any functionality exposed via web browser.
+Except from the Fever API (see below) the current version of Coldsweat has the ability to import a feed at time via the web browser.
 
 == Fever API endpoint
 
-Every Coldsweat installation has a Fever API endpoint. Suppose you have installed Coldsweat under the {{{coldsweat}}} directory on you local web server the endpoint will be:
+Every Coldsweat installation has a Fever API endpoint. Depending on the deploy method the Fever API will have a different web address.
 
+=== Local test server
 {{{
-http://localhost/coldsweat/fever
+http://localhost:8080/fever
 }}}
 
+=== WSGI/Passenger deploy
+{{{
+http://mydomain.tld/fever
+}}}
+
+See also [[Deploy on Dreamhost]].
+
+=== CGI deploy (slow, not recommended)
+{{{
+http://localhost/coldsweat/index.cgi/fever
+http://localhost/index.cgi/fever
+}}}
+
+=== FastCGI deploy
+{{{
+http://localhost/coldsweat/dispatch.fcgi/fever
+http://localhost/dispatch.fcgi/fever
+}}}
 
