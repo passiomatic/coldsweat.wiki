@@ -3,6 +3,7 @@ Welcome to the Coldsweat wiki.
 == User documentation 
 
 * [[Setup]] 
+* [[Deploy on Dreamhost]]
 
 == Developer notes
 
@@ -46,6 +47,12 @@ Reeder has an option to force a "server feed refresh" just before syncing, it pr
 curl -L -s http://yourdomain.com/fever/?refresh
 }}}
 
-The bit above has been copied from http://bioneural.net/2013/04/03/replacing-google-reader-with-fever/. I don't think it's a good idea to let client to force a feed refresh on demand. Feed refresh is potentially a slow and long operation and locks database (at least when using SQLite).
+The bit above has been copied from [[this Bioneural.net post|http://bioneural.net/2013/04/03/replacing-google-reader-with-fever/]]. 
+
+I don't think it's a good idea to let client to force a feed refresh on demand. Feed refresh is potentially a slow and long operation and locks database — at least when using SQLite.
+
+Currently Coldsweat offers a placeholder page while issuing a GET on Fever endpoint so that "server feed 
+refresh" request is simply ignored without throwing an error.
+
 
 
