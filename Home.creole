@@ -4,11 +4,13 @@ Welcome to the Coldsweat wiki.
 
 * [[Setup]] 
 * [[Deploy on Dreamhost]]
+* [[Keyboard Shortcuts]]
 
 == Developer notes
 
 === iOS Reeder requests
 A collection of log dumps from iOS Reeder app. Mostly used to document which requests are more frequent and how Reeder use Fever API.
+
 
 ==== On Sync
 {{{
