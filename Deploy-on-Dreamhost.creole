@@ -2,7 +2,7 @@ After various attempts I've found out that the preferred method to deploy Coldsw
 
 Luckily there's quite a lot of documentation on how to do it. In this document I'll go through the basic steps and give some pointers to let you explore the matter further.
 
-== Installing you own version of Python
+== Installing your own version of Python
 This is not required anymore since in the past months Dreamhost updated Python to version 2.6.x on its servers. 
 
 Still you will need to download and installs the Coldsweat dependencies and it is probably easier to have them under the same ~/local directory. The procedure it is pretty straightforward and it is described in  [[Install Python 2.7 on DreamHost|http://www.ricksresources.com/2012/07/install-python-27-dreamhost/]] and in the [[Dreamhost wiki itself|http://wiki.dreamhost.com/Python#Building_a_custom_version_of_Python]]. 
@@ -49,7 +49,11 @@ drwxrwxr-x  2 username groupid    32 Jul  2 11:29 tmp
 
 
 == That strange tmp/restart.txt file
-@@TODO
+This step is optional but indeed very useful: by //touching// the empty file {{{tmp/restart.txt}}} you have a way to tell the Passenger machinery to restart the app.
+
+{{{
+touch tmp/restart.txt
+}}}   
 
 == Serving static files
 Coldsweat {{{static}}} will our public directory. So, first move or delete the preexisting {{{public}}} directory, then create a symbolic link pointing to {{{static}}}:
