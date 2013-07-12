@@ -57,4 +57,5 @@ Currently Coldsweat offers a placeholder page while issuing a GET on Fever endpo
 refresh" request is simply ignored without throwing an error.
 
 
-
+== Coldsweat and Twitter
+[[Coldsweat-and-Twitter-integration]]
