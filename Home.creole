@@ -58,4 +58,4 @@ refresh" request is simply ignored without throwing an error.
 
 
 == Coldsweat and Twitter
-See [[Coldsweat-and-Twitter-integration]].
+See [[Coldsweat and Twitter integration]].
