@@ -41,6 +41,8 @@ Every Coldsweat installation has a Fever API endpoint. Depending on the deploy m
 http://localhost:8080/fever
 }}}
 
+**Note**: test server is not currently available in the repos, since I'm figuring out how to serve static files //without// requiring Paste's {{{cascade}}} module.
+
 === WSGI/Passenger deploy
 {{{
 http://mydomain.tld/fever
