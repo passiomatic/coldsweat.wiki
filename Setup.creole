@@ -20,6 +20,12 @@ Then install all the mandatory dependencies by typing:
 pip install -r requirements.txt
 }}}
 
+== Copy the etc/config file
+Copy or rename the sample configuration file:
+{{{
+cp etc/config-sample etc/config 
+}}}
+
 == Import and fetch feeds
 
 Currently there is a really naive {{{import_feeds.py}}} script which expects to load an OPML {{{subscriptions.xml}}} file from the same directory. The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds.
