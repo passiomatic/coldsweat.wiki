@@ -57,12 +57,14 @@ http://mydomain.tld/fever
 See also [[Deploy on Dreamhost]].
 
 === CGI deploy (slow, not recommended)
+Installed on {{{coldsweat}}} sub dir or on site's root:
 {{{
 http://localhost/coldsweat/index.cgi/fever
 http://localhost/index.cgi/fever
 }}}
 
 === FastCGI deploy
+Installed on {{{coldsweat}}} sub dir or on site's root:
 {{{
 http://localhost/coldsweat/dispatch.fcgi/fever
 http://localhost/dispatch.fcgi/fever
