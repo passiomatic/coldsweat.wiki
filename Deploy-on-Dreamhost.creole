@@ -56,7 +56,7 @@ touch tmp/restart.txt
 }}}   
 
 == Serving static files
-Coldsweat {{{static}}} will our public directory. So, first move or delete the preexisting {{{public}}} directory, then create a symbolic link pointing to {{{static}}}:
+Coldsweat {{{static}}} will be our public directory. So, first move or delete the preexisting {{{public}}} directory, then create a symbolic link pointing to {{{static}}}:
 
 {{{
 ln -s /static public
