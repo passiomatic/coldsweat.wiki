@@ -38,6 +38,21 @@ You can configure Coldsweat by tweaking the {{{etc/config}}} file.
 
 Except from the Fever API (see below) the current version of Coldsweat has the ability to import a feed at time via the web browser.
 
+== Deploy using CGI and Apache
+{{{
+<VirtualHost *:80>
+    DocumentRoot "/path/to/coldsweat/static"
+    ServerName yourdomain.tld
+
+    # Set up CGI handler
+    AddHandler cgi-script .cgi
+    Options +FollowSymLinks +ExecCGI
+
+    DirectoryIndex index.cgi
+    ScriptAlias /index.cgi /path/to/coldsweat/index.cgi/
+</VirtualHost>
+}}}
+
 == Deploy using FastCGI and Apache
 Deploy using FastCGI and Apache's VirtualHost directive is pretty straightforward.
 
