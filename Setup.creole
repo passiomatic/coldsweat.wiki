@@ -39,6 +39,7 @@ You can configure Coldsweat by tweaking the {{{etc/config}}} file.
 Except from the Fever API (see below) the current version of Coldsweat has the ability to import a feed at time via the web browser.
 
 == Deploy using CGI and Apache
+Deploy using CGI and Apache's VirtualHost directive is pretty straightforward.
 {{{
 <VirtualHost *:80>
     DocumentRoot "/path/to/coldsweat/static"
@@ -53,8 +54,15 @@ Except from the Fever API (see below) the current version of Coldsweat has the a
 </VirtualHost>
 }}}
 
+First set site root to the Coldsweat {{{static}}} directory, so configuration settings and database files won't be exposed to the web. Then the ScriptAlias directive maps the index file to the {{{/index.cgi}}} request.
+
+Finally make sure index file is executable by issuing a {{{chmod}}} command:
+{{{
+chmod 755 index.cgi
+}}}
+
 == Deploy using FastCGI and Apache
-Deploy using FastCGI and Apache's VirtualHost directive is pretty straightforward.
+Deploy using FastCGI and Apache's VirtualHost directive is also straightforward and similar to the CGI deploy.
 
 {{{
 <VirtualHost *:80>
@@ -70,7 +78,7 @@ Deploy using FastCGI and Apache's VirtualHost directive is pretty straightforwar
 </VirtualHost>
 }}}
 
-Like for CGI {{{index.cgi}}} file, {{{dispatch.fcgi}}} should be executable. 
+Like for CGI {{{index.cgi}}} file, {{{dispatch.fcgi}}} must be executable. 
 
 
 
