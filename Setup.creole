@@ -38,35 +38,26 @@ You can configure Coldsweat by tweaking the {{{etc/config}}} file.
 
 Except from the Fever API (see below) the current version of Coldsweat has the ability to import a feed at time via the web browser.
 
-== Fever API endpoint
+== Deploy using FastCGI and Apache
+Deploy using FastCGI and Apache's VirtualHost directive is pretty straightforward.
 
-Every Coldsweat installation has a Fever API endpoint. Depending on the deploy method the Fever API will have a different web address.
-
-=== Local test server
 {{{
-http://localhost:8080/fever
+<VirtualHost *:80>
+    DocumentRoot "/path/to/coldsweat/static"
+    ServerName yourdomain.tld
+
+    # Set up FastCGI handler
+    AddHandler fastcgi-script .fcgi
+    Options +FollowSymLinks +ExecCGI
+
+    DirectoryIndex dispatch.fcgi
+    ScriptAlias /dispatch.fcgi /path/to/coldsweat/dispatch.fcgi/
+</VirtualHost>
 }}}
 
-**Note**: test server is not currently available in the repos, since I'm figuring out how to serve static files //without// requiring Paste's {{{cascade}}} module.
+Like for CGI {{{index.cgi}}} file, {{{dispatch.fcgi}}} should be executable. 
 
-=== WSGI/Passenger deploy
-{{{
-http://mydomain.tld/fever
-}}}
 
-See also [[Deploy on Dreamhost]].
 
-=== CGI deploy (slow, not recommended)
-Installed on {{{coldsweat}}} sub dir or on site's root:
-{{{
-http://localhost/coldsweat/index.cgi/fever
-http://localhost/index.cgi/fever
-}}}
 
-=== FastCGI deploy
-Installed on {{{coldsweat}}} sub dir or on site's root:
-{{{
-http://localhost/coldsweat/dispatch.fcgi/fever
-http://localhost/dispatch.fcgi/fever
-}}}
 
