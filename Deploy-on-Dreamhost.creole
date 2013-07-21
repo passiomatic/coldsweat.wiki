@@ -1,20 +1,19 @@
-After various attempts I've found out that the preferred method to deploy Coldsweat on the shared-hosting provider Dreamhost is the so-called Passenger solution.
+After various attempts I've found out that the preferred method to deploy Coldsweat on the shared-hosting provider DreamHost is the so-called Passenger solution.
 
-Luckily there's quite a lot of documentation on how to do it. In this document I'll go through the basic steps and give some pointers to let you explore the matter further.
+Luckily there's quite a lot of documentation on how to do it. In this document I'll go through the most important steps and give some pointers to let you explore the matter further.
 
 == Installing your own version of Python
-This is not required anymore since in the past months Dreamhost updated Python to version 2.6.x on its servers. 
+This is not required anymore since in the past months DreamHost updated Python to version 2.6.x on its servers. 
 
-Still you will need to download and installs the Coldsweat dependencies and it is probably easier to have them under the same ~/local directory. The procedure it is pretty straightforward and it is described in  [[Install Python 2.7 on DreamHost|http://www.ricksresources.com/2012/07/install-python-27-dreamhost/]] and in the [[Dreamhost wiki itself|http://wiki.dreamhost.com/Python#Building_a_custom_version_of_Python]]. 
+Still you will need to download and install the Coldsweat dependencies and it is probably easier to have them under the same ~/local directory. The procedure to install your own Python version is pretty straightforward and it's described in  [[Install Python 2.7 on DreamHost|http://www.ricksresources.com/2012/07/install-python-27-dreamhost/]] and in the [[DreamHost wiki itself|http://wiki.dreamhost.com/Python#Building_a_custom_version_of_Python]]. 
 
-Using Virtualenv is another option, but it is not really strictly required to run Coldsweat.
+Using Virtualenv is another option, but it is not required to run Coldsweat.
 
 == Creating a domain
 Using Passenger implies that you have a domain (or a subdomain) to dedicate to a single Coldsweat installation. A lot of details are covered in [[Python WSGI Apps on DreamHost Shared Hosting|http://www.ricksresources.com/2012/07/writing-wsgi-apps-on-dreamhost-shared-hosting/]]
 
-
 == The Passenger script
-Hehe's the script you will need to upload to your domain. It **must** be called {{{passenger_wsgi.py}}}. Dreamhost Passeger machinery would later import this script as a regular Python module, so it hasn't be an executable or having special file permissions.
+Hehe's the script you will need to upload to your domain, assuming you are using Coldsweat cloned from the **master** branch. The script **must** be called {{{passenger_wsgi.py}}}. Dreamhost Passeger machinery would later import this script as a regular Python module, so it hasn't be an executable or having special file permissions.
 
 {{{
 import sys, os
@@ -56,12 +55,14 @@ touch tmp/restart.txt
 }}}   
 
 == Serving static files
-Coldsweat {{{static}}} will be our public directory. So, first move or delete the preexisting {{{public}}} directory, then create a symbolic link pointing to {{{static}}}:
+Coldsweat {{{static}}} will be our public directory. So, first move or delete the preexisting {{{public}}} directory created by the DreamHost bot, then create a symbolic link pointing to {{{static}}}:
 
 {{{
 ln -s /static public
 }}}
 
+== Final steps
+Back on [[Setup]] page and make sure the follow the remaining steps.
 
 == References
 * [[Install Python 2.7 on DreamHost|http://www.ricksresources.com/2012/07/install-python-27-dreamhost/]]
