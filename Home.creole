@@ -1,6 +1,6 @@
 Welcome to the Coldsweat wiki.
 
-== User documentation 
+== Relevant sections 
 
 * [[Setup]] 
 * [[Deploy on Dreamhost]]
