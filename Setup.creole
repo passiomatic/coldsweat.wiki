@@ -36,10 +36,6 @@ By default the script will create the {{{data/coldsweat.db}}} file using Sqlite 
 
 After the feeds has been imported you can start a refresh by running the {{{refresh_feeds.py}}} file. You should use {{{cron}}} or similar utilities to schedule feeds refresh on a regular basis.
 
-== Web views
-
-Except from the Fever API (see below) the current version of Coldsweat has the ability to import a feed at time via the web browser.
-
 == Deploy using Passenger
 See [[Deploy-on-Dreamhost]].
 
