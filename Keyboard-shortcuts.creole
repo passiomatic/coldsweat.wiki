@@ -1,6 +1,6 @@
 To maintain familiarity let's copy Google Reader shortcuts as much as possible, see: https://support.google.com/reader/answer/69973?hl=en
 
-You can find planned Rader-like shortcuts below. Items in **bold** are already implemented in the new UI branch.
+You can find planned Reader-like shortcuts below. Items in **bold** are already implemented in the new UI branch.
 
 == Navigation		
 **j/k**	item down/up	selects the next/previous item in the list
