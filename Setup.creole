@@ -26,19 +26,24 @@ Copy or rename the sample configuration file:
 cp etc/config-sample etc/config 
 }}}
 
+You can configure Coldsweat by tweaking the {{{etc/config}}} file.
+
 == Import and fetch feeds
 
-Currently there is a really naive {{{import_feeds.py}}} script which expects to load an OPML {{{subscriptions.xml}}} file from the same directory. The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds.
+Currently there is a really naive {{{import_feeds.py}}} script which expects to load an OPML {{{subscriptions.xml}}} file from the same directory and assign it to the //default// user. The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds.
 
-By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. After  the feeds has been imported you can start a refresh by running the {{{refresh_feeds.py}}} file.
+By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. 
 
-You can configure Coldsweat by tweaking the {{{etc/config}}} file.
+After the feeds has been imported you can start a refresh by running the {{{refresh_feeds.py}}} file. You should use {{{cron}}} or similar utilities to schedule feeds refresh on a regular basis.
 
 == Web views
 
 Except from the Fever API (see below) the current version of Coldsweat has the ability to import a feed at time via the web browser.
 
-== Deploy using CGI and Apache
+== Deploy using Passenger
+See [[Deploy-on-Dreamhost]].
+
+== Deploy using CGI and Apache (slow, not recommended)
 Deploy using CGI and Apache's VirtualHost directive is pretty straightforward.
 {{{
 <VirtualHost *:80>
@@ -78,7 +83,7 @@ Deploy using FastCGI and Apache's VirtualHost directive is also straightforward 
 </VirtualHost>
 }}}
 
-Like for CGI {{{index.cgi}}} file, {{{dispatch.fcgi}}} must be executable. 
+Like for CGI {{{index.cgi}}} file, {{{dispatch.fcgi}}} must have executable permissions. 
 
 
 
