@@ -20,13 +20,11 @@ Then install all the mandatory dependencies by typing:
 pip install -r requirements.txt
 }}}
 
-== Copy the etc/config file
+== Create the etc/config file
 Copy or rename the sample configuration file:
 {{{
 cp etc/config-sample etc/config 
 }}}
-
-You can configure Coldsweat by tweaking the {{{etc/config}}} file.
 
 == Import and fetch feeds
 
