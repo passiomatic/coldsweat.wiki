@@ -34,6 +34,25 @@ By default the script will create the {{{data/coldsweat.db}}} file using Sqlite 
 
 After the feeds has been imported you can start a refresh by running the {{{refresh_feeds.py}}} file. You should use {{{cron}}} or similar utilities to schedule feeds refresh on a regular basis.
 
+== The default user
+Currectly Coldsweat uses the default user (username is "default" password is "default") to perform all operations. This will be fixed in version 0.8.0, also see [[issue #4|https://github.com/passiomatic/coldsweat/issues/4]]. 
+
+If you are technically inclined you can change the default user password by altering the {{{users}}} database table or via the Python interpreter using the following commands:
+
+{{{
+Underworld:coldsweat$ python
+Python 2.6.1 (r261:67515, Jun 24 2010, 21:47:49) 
+[GCC 4.2.1 (Apple Inc. build 5646)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from coldsweat.models import * 
+>>> connect()
+>>> u = User.get(User.username=='default')
+>>> u.password = 'secret'
+>>> u.save()
+>>> ^D
+}}}
+
+
 == Deploy using Passenger
 See [[Deploy on DreamHost]].
 
