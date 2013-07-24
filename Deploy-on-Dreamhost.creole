@@ -22,8 +22,8 @@ INTERP = "/home/username/local/bin/python"
 if sys.executable != INTERP: os.execl(INTERP, INTERP, *sys.argv)
 
 sys.path.append('/home/username/coldsweat.yourdomain.com')
-from coldsweat.app import ExceptionMiddleware, ColdsweatApp
-application = ExceptionMiddleware(ColdsweatApp())
+from coldsweat.app import setup_app
+application = setup_app()
 }}}
 
 Where {{{username}}} is your Dreamhost user name.
