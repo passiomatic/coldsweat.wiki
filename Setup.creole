@@ -35,7 +35,7 @@ By default the script will create the {{{data/coldsweat.db}}} file using Sqlite 
 After the feeds has been imported you can start a refresh by running the {{{refresh_feeds.py}}} file. You should use {{{cron}}} or similar utilities to schedule feeds refresh on a regular basis.
 
 == Deploy using Passenger
-See [[Deploy-on-Dreamhost]].
+See [[Deploy on DreamHost]].
 
 == Deploy using CGI and Apache (slow, not recommended)
 Deploy using CGI and Apache's VirtualHost directive is pretty straightforward.
@@ -61,7 +61,7 @@ chmod 755 index.cgi
 }}}
 
 == Deploy using FastCGI and Apache
-Deploy using FastCGI and Apache's VirtualHost directive is also straightforward and similar to the CGI deploy.
+Deploy using FastCGI and Apache's VirtualHost directive is also straightforward and quite similar to the CGI deploy.
 
 {{{
 <VirtualHost *:80>
@@ -77,7 +77,7 @@ Deploy using FastCGI and Apache's VirtualHost directive is also straightforward 
 </VirtualHost>
 }}}
 
-Like for CGI {{{index.cgi}}} file, {{{dispatch.fcgi}}} must have executable permissions. 
+Like the {{{index.cgi}}} {{{dispatch.fcgi}}} file must have executable permissions. 
 
 
 
