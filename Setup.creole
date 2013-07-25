@@ -34,7 +34,7 @@ python sweat.py setup
 
 By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. A default user "coldsweat" will also be created and you will be asked for a password. 
 
-If you would like use a different username run the sweat utility with the -u option:
+If you would like use a different user run the sweat utility with the -u option:
 {{{
 python sweat.py setup -u johndoe
 }}}
@@ -47,7 +47,7 @@ python sweat.py import subscriptions.xml
 
 The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds.
 
-Again, if you would like to assign imported feeds to a different username run the sweat utility with the -u option:
+Again, if you would like to assign imported feeds to a different user run the sweat utility with the -u option:
 {{{
 python sweat.py import -u johndoe subscriptions.xml
 }}}
@@ -60,7 +60,9 @@ python sweat.py refresh
 You should use {{{cron}}} or similar utilities to schedule refreshes on a regular basis.
 
 == Hacking user accounts
-Currectly Coldsweat doesn't allow to edit user accounts. If you are technically inclined you can change the users information by altering the {{{users}}} database table or via the Python interpreter. For example this  snippet will change the johndoe's password to "secret":
+Currectly Coldsweat doesn't allow to edit user accounts. If you are technically inclined you can change the users information by altering the {{{users}}} database table or via the Python interpreter. 
+
+For example this  snippet will change the johndoe's password to "secret":
 
 {{{
 Underworld:coldsweat$ python
