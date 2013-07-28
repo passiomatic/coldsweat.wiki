@@ -1,3 +1,10 @@
+== Python version
+Python 2.6+ is required. Actually Coldsweat isn't compatible with Python 3.x. To see what's version of Python is installed in your system run Python with the -V option:
+{{{
+Underworld:~$ python -V
+Python 2.6.1
+}}}
+
 == Install dependencies
 
 Coldsweat uses various third-party packages:
