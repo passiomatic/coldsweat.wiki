@@ -26,7 +26,7 @@ Copy or rename the sample configuration file:
 cp etc/config-sample etc/config 
 }}}
 
-== Create database
+== Create the database
 Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like setup:  
 {{{
 python sweat.py setup
@@ -45,14 +45,18 @@ The "import" command will load a given OPML file and assign it to the default us
 python sweat.py import subscriptions.xml
 }}}
 
-The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds.
-
-Again, if you would like to assign imported feeds to a different user run the sweat utility with the -u option:
+The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds. Again, if you would like to assign imported feeds to a different user run the sweat utility with the -u option:
 {{{
 python sweat.py import -u johndoe subscriptions.xml
 }}}
 
-After the feeds has been imported you can start a refresh by running the "refresh" command:
+Fo testing purposes there's a sample OPML file called {{{subscriptions.xml}}} under the {{{coldsweat/tests/}}} directory. To use it type: 
+{{{
+python sweat.py import coldsweat/tests/subscriptions.xml
+}}}
+
+
+After the feeds have been imported you can start a refresh by running the "refresh" command:
 {{{
 python sweat.py refresh
 }}}
