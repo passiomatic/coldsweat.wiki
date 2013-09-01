@@ -84,6 +84,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> connect()
 >>> u = User.get(User.username=='johndoe')
 >>> u.password = 'secret'
+>>> u.api_key = User.make_api_key(u.username, u.password)
 >>> u.save()
 >>> ^D
 }}}
