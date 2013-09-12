@@ -1,0 +1,21 @@
+If you want to run Coldsweat with Ngnix web server you need to bind it to a socket. This is a modified {{{dispatch.fcgi}}} file suitable to run Coldsweat using FastCGI.
+
+{{{
+#!/usr/bin/env python
+"""
+Boostrap file for FastCGI environments
+"""
+
+try:
+    from flup.server.fcgi_fork import WSGIServer
+except ImportError, exc:
+    print 'Error: unable to import Flup package.\nColdsweat needs Flup to run as a FastCGI process.\nDownload it from PyPI: http://pypi.python.org/pypi/flup'
+    raise exc
+
+from coldsweat.app import setup_app
+
+if __name__ == '__main__':
+    WSGIServer(setup_app(),bindAddress='/tmp/coldsweat-fcgi.sock').run()
+}}}
+
+**Note**: See [[issue #21|https://github.com/passiomatic/coldsweat/issues/21]] for more information. 
