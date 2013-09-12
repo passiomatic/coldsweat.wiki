@@ -4,5 +4,6 @@ Welcome to the Coldsweat wiki.
 
 * [[Setup]] 
 * [[Deploy on Dreamhost]]
+* [[Using Coldsweat with Nginx]]
 * [[Keyboard Shortcuts]]
 * [[Developer Notes]]
