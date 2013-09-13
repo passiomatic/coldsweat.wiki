@@ -1,6 +1,6 @@
 If you want to run Coldsweat with Ngnix web server you need to bind it to a socket. This is a modified {{{dispatch.fcgi}}} file suitable to run Coldsweat using FastCGI.
 
-{{{
+``` python
 #!/usr/bin/env python
 """
 Boostrap file for FastCGI environments
@@ -16,6 +16,6 @@ from coldsweat.app import setup_app
 
 if __name__ == '__main__':
     WSGIServer(setup_app(),bindAddress='/tmp/coldsweat-fcgi.sock').run()
-}}}
+```
 
 **Note**: See [[issue #21|https://github.com/passiomatic/coldsweat/issues/21]] for more information. 
