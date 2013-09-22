@@ -36,6 +36,7 @@ cp etc/config-sample etc/config
 == Create the database
 Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like setup:  
 {{{
+cd /path/to/coldsweat
 python sweat.py setup
 }}}
 
