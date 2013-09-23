@@ -30,13 +30,13 @@ pip install -r requirements.txt
 == Create the etc/config file
 Change to the directory where you installed Coldsweat and copy or rename the sample configuration file:
 {{{
+cd /path/to/coldsweat
 cp etc/config-sample etc/config 
 }}}
 
 == Create the database
 Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like setup:  
 {{{
-cd /path/to/coldsweat
 python sweat.py setup
 }}}
 
