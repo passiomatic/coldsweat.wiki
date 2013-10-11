@@ -47,7 +47,7 @@ drwxrwxr-x  2 username groupid    32 Jul  2 11:29 tmp
 }}}
 
 
-== That strange tmp/restart.txt file
+=== That strange tmp/restart.txt file
 This step is optional but indeed very useful: by //touching// the empty file {{{tmp/restart.txt}}} you have a way to tell the Passenger machinery to restart the app.
 
 {{{
