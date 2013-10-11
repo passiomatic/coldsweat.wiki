@@ -1,5 +1,5 @@
 == Tweet this post
-One obvious integration is to be able to tweet a given post from the article panel (the third). This is pretty simple by using one of the many Twitter wrappers out there, like [[pyhton-twitter|http://code.google.com/p/python-twitter/]] or [[TweetPony|https://github.com/Mezgrman/TweetPony]]. This feature is scheduled in a future release (0.9?) after the merge of the UI branch into master. 
+One obvious integration is to be able to tweet a given post from the article panel. This is pretty simple by using one of the many Twitter wrappers out there, like [[pyhton-twitter|http://code.google.com/p/python-twitter/]] or [[TweetPony|https://github.com/Mezgrman/TweetPony]]. This feature is scheduled in a future release (0.9?) after the merge of the UI branch into master. 
 
 Still not sure what kind of auth approach to use. There are [[many options available|https://dev.twitter.com/docs/auth/obtaining-access-tokens]].
 
