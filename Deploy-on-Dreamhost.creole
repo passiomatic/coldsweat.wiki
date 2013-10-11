@@ -28,7 +28,7 @@ application = setup_app()
 
 Where {{{username}}} is your Dreamhost user name.
 
-== Upload Coldsweat files
+== Uploading the Coldsweat files
 You can upload — or git clone — the Coldsweat files to your domain. You'll end up having something like this in the domain root directory:
 
 {{{
