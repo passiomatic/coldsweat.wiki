@@ -1,7 +1,5 @@
 Welcome to the Coldsweat wiki.
 
-== Relevant sections 
-
 * [[Setup]] 
 * [[Deploy on Dreamhost]]
 * [[Using Coldsweat with Nginx]]
