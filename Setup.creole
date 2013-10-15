@@ -17,30 +17,30 @@ Coldsweat uses various third-party packages:
 * [[Flup|https://pypi.python.org/pypi/flup]], FastCGI support (optional)
 * [[Mysql-python|https://pypi.python.org/pypi/MySQL-python]]  (optional)
 
-If you don't have the {{{pip}}} utility first install it with:
+If you don't have the Pip utility first install it with:
 {{{
 easy_install pip
 }}}
 
-Then install all the mandatory dependencies by typing:
+Then change to the directory where you installed Coldsweat and install all the mandatory dependencies:
 {{{
+cd /path/to/coldsweat
 pip install -r requirements.txt
 }}}
 
 == Create the etc/config file
-Change to the directory where you installed Coldsweat and copy or rename the sample configuration file:
+Copy or rename the sample configuration file:
 {{{
-cd /path/to/coldsweat
 cp etc/config-sample etc/config 
 }}}
 
 == Create the database
-Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like setup:  
+Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like //setup//:  
 {{{
 python sweat.py setup
 }}}
 
-By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. A default user "coldsweat" will also be created and you will be asked for a password. 
+By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. A default user named //coldsweat// will also be created and you will be asked for a password. 
 
 If you would like use a different user run the sweat utility with the -u option:
 {{{
@@ -48,7 +48,7 @@ python sweat.py setup -u johndoe
 }}}
 
 == Import and fetch feeds
-The "import" command will load a given OPML file and assign it to the default user "coldsweat":
+The //import// command will load a given OPML file and assign it to the default user //coldsweat//:
 {{{
 python sweat.py import subscriptions.xml
 }}}
@@ -58,23 +58,22 @@ The subscriptions file has the same format produced by the Takeout procedure whi
 python sweat.py import -u johndoe subscriptions.xml
 }}}
 
-Fo testing purposes there's a sample OPML file called {{{subscriptions.xml}}} under the {{{coldsweat/tests/}}} directory. To use it type: 
+Fo testing purposes there's a sample OPML file called {{{subscriptions.xml}}} under the {{{coldsweat/tests/}}} directory. To import it run: 
 {{{
 python sweat.py import coldsweat/tests/subscriptions.xml
 }}}
 
-
-After the feeds have been imported you can start a refresh by running the "refresh" command:
+After the feeds have been imported you can start a refresh by running the //refresh// command:
 {{{
 python sweat.py refresh
 }}}
  
-You should use {{{cron}}} or similar utilities to schedule refreshes on a regular basis.
+You should use Cron or similar utilities to schedule refreshes on a regular basis.
 
 == Hacking user accounts
-Currectly Coldsweat doesn't allow to edit user accounts. If you are technically inclined you can change the users information by altering the {{{users}}} database table or via the Python interpreter. 
+Currectly Coldsweat doesn't allow to edit user accounts. If you are technically inclined you can change the users information by altering the //users// database table or via the Python interpreter. 
 
-For example this  snippet will change the johndoe's password to "secret":
+For example this snippet will change the johndoe's password to "secret":
 
 {{{
 Underworld:coldsweat$ python
@@ -112,7 +111,7 @@ Deploy using CGI and Apache's VirtualHost directive is pretty straightforward.
 
 First set site root to the Coldsweat {{{static}}} directory, so configuration settings and database files won't be exposed to the web. Then the ScriptAlias directive maps the index file to the {{{/index.cgi}}} request.
 
-Finally make sure index file is executable by issuing a {{{chmod}}} command:
+Finally make sure index file is executable by issuing a //chmod// command:
 {{{
 chmod 755 index.cgi
 }}}
@@ -134,7 +133,7 @@ Deploy using FastCGI and Apache's VirtualHost directive is also straightforward 
 </VirtualHost>
 }}}
 
-Like the {{{index.cgi}}} {{{dispatch.fcgi}}} file must have executable permissions. 
+As usual the {{{dispatch.fcgi}}} file must have executable permissions. 
 
 
 
