@@ -13,8 +13,28 @@ Using Virtualenv is another option, but it is not required to run Coldsweat.
 Using Passenger implies that you have a domain (or a subdomain) to dedicate to a single Coldsweat installation. A lot of details are covered in [[Python WSGI Apps on DreamHost Shared Hosting|http://www.ricksresources.com/2012/07/writing-wsgi-apps-on-dreamhost-shared-hosting/]]
 
 == The Passenger script
-Hehe's the script you will need to upload to your domain, assuming you are using Coldsweat cloned from the **master** branch. The script **must** be called {{{passenger_wsgi.py}}}. Dreamhost Passeger machinery would later import this script as a regular Python module, so it hasn't be an executable or having special file permissions.
+Here's the script you will need to upload to your domain, assuming you are using Coldsweat cloned from the **master** branch. 
 
+The script **must** be called {{{passenger_wsgi.py}}}. Dreamhost Passeger machinery would later import this script as a regular Python module, so it hasn't be an executable or having special file permissions.
+
+{{{
+import sys, os
+
+INTERP = "/home/username/local/bin/python"
+#INTERP is present twice so that the new python interpreter knows the actual executable path
+if sys.executable != INTERP: os.execl(INTERP, INTERP, *sys.argv)
+
+sys.path.append('/home/username/coldsweat.yourdomain.com')
+from coldsweat.app import ExceptionMiddleware
+from coldsweat.fever import fever_app
+from coldsweat.frontend import frontend_app
+from coldsweat.cascade import Cascade
+
+application = ExceptionMiddleware(Cascade([fever_app, frontend_app]))
+}}}
+
+=== Versions 0.8.x
+If you are using an older version of Coldsweat use this script instead:
 {{{
 import sys, os
 INTERP = "/home/username/local/bin/python"
@@ -26,7 +46,7 @@ from coldsweat.app import setup_app
 application = setup_app()
 }}}
 
-Where {{{username}}} is your Dreamhost user name.
+In both scripts {{{username}}} is your Dreamhost user name.
 
 == Uploading the Coldsweat files
 You can upload — or git clone — the Coldsweat files to your domain. You'll end up having something like this in the domain root directory:
