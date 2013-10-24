@@ -28,3 +28,20 @@ gunicorn --bind unix:/tmp/coldsweat.sock coldsweat.app:app
 ```
 
 Voila!
+
+If you want Coldsweat to start on every server start and are using Ubuntu, put this in `/etc/init/coldsweat.conf`:
+
+``` upstart
+description "coldsweat"
+
+start on (filesystem)
+stop on runlevel [016]
+
+respawn
+console log
+setuid www-data
+setgid www-data
+chdir /path/to/coldsweat/
+
+exec venv/bin/gunicorn --bind unix:/tmp/coldsweat.sock coldsweat.app:app
+```
