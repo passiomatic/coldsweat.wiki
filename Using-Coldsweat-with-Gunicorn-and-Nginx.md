@@ -1,0 +1,30 @@
+Start with this nginx site description:
+
+```
+upstream app_server {
+    server unix:/tmp/coldsweat.sock fail_timeout=0;
+}
+server {
+    root /path/to/coldsweat/static/;
+    location / { try_files $uri @coldsweat; }
+    location @coldsweat {
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header Host $http_host;
+            proxy_redirect off;
+            proxy_pass http://app_server;
+    }
+}
+```
+
+Add the following line to the very end of coldsweat/app.py:
+```
+app = setup_app()
+```
+
+Install Gunicorn however you wish and then run it with the following command:
+```
+cd /path/to/coldsweat
+gunicorn --bind unix:/tmp/coldsweat.sock coldsweat.app:app
+```
+
+Voila!
