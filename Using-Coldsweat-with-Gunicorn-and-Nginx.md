@@ -1,6 +1,6 @@
 Start with this nginx site description:
 
-```
+``` nginx
 upstream app_server {
     server unix:/tmp/coldsweat.sock fail_timeout=0;
 }
@@ -17,12 +17,12 @@ server {
 ```
 
 Add the following line to the very end of coldsweat/app.py:
-```
+``` python
 app = setup_app()
 ```
 
 Install Gunicorn however you wish and then run it with the following command:
-```
+``` bash
 cd /path/to/coldsweat
 gunicorn --bind unix:/tmp/coldsweat.sock coldsweat.app:app
 ```
