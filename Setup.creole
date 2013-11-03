@@ -1,7 +1,7 @@
 == Python version
 Python 2.6+ is required. Actually Coldsweat isn't compatible with Python 3.x. To see what's version of Python is installed in your system run Python with the -V option:
 {{{
-Underworld:~$ python -V
+$ python -V
 Python 2.6.1
 }}}
 
@@ -19,43 +19,43 @@ Coldsweat uses various third-party packages:
 
 If you don't have the Pip utility first install it with:
 {{{
-easy_install pip
+$ easy_install pip
 }}}
 
 Then change to the directory where you installed Coldsweat and install all the mandatory dependencies:
 {{{
-cd /path/to/coldsweat
-pip install -r requirements.txt
+$ cd /path/to/coldsweat
+$ pip install -r requirements.txt
 }}}
 
 == Create the etc/config file
 Copy or rename the sample configuration file:
 {{{
-cp etc/config-sample etc/config 
+$ cp etc/config-sample etc/config 
 }}}
 
 == Create the database
 Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like //setup//:  
 {{{
-python sweat.py setup
+$ python sweat.py setup
 }}}
 
 By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. A default user named //coldsweat// will also be created and you will be asked for a password. 
 
 If you would like use a different user run the sweat utility with the -u option:
 {{{
-python sweat.py setup -u johndoe
+$ python sweat.py setup -u johndoe
 }}}
 
 == Import and fetch feeds
 The //import// command will load a given OPML file and assign it to the default user //coldsweat//:
 {{{
-python sweat.py import subscriptions.xml
+$ python sweat.py import subscriptions.xml
 }}}
 
 The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds. Again, if you would like to assign imported feeds to a different user run the sweat utility with the -u option:
 {{{
-python sweat.py import -u johndoe subscriptions.xml
+$ python sweat.py import -u johndoe subscriptions.xml
 }}}
 
 Fo testing purposes there's a sample OPML file called {{{subscriptions.xml}}} under the {{{coldsweat/tests/}}} directory. To import it run: 
@@ -65,10 +65,18 @@ python sweat.py import coldsweat/tests/subscriptions.xml
 
 After the feeds have been imported you can start a refresh by running the //refresh// command:
 {{{
-python sweat.py refresh
+$ python sweat.py refresh
 }}}
  
 You should use Cron or similar utilities to schedule refreshes on a regular basis.
+
+== Starting a local server
+The code in master branch now includes an HTTP server to try out Coldsweat locally. Use the //serve// command to start the server on port 8080:
+{{{
+$ python sweat.py serve
+Serving on http://localhost:8080
+^CInterrupted by user
+}}}
 
 == Hacking user accounts
 Currectly Coldsweat doesn't allow to edit user accounts. If you are technically inclined you can change the users information by altering the //users// database table or via the Python interpreter. 
@@ -76,7 +84,7 @@ Currectly Coldsweat doesn't allow to edit user accounts. If you are technically 
 For example this snippet will change the johndoe's password to "secret":
 
 {{{
-Underworld:coldsweat$ python
+$ python
 Python 2.6.1 (r261:67515, Jun 24 2010, 21:47:49) 
 [GCC 4.2.1 (Apple Inc. build 5646)] on darwin
 Type "help", "copyright", "credits" or "license" for more information.
