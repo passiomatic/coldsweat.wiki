@@ -98,9 +98,6 @@ Type "help", "copyright", "credits" or "license" for more information.
 }}}
 
 
-== Deploy using Passenger
-See [[Deploy on DreamHost]].
-
 == Deploy using CGI and Apache (slow, not recommended)
 Deploy using CGI and Apache's VirtualHost directive is pretty straightforward.
 {{{
@@ -143,6 +140,11 @@ Deploy using FastCGI and Apache's VirtualHost directive is also straightforward 
 
 As usual the {{{dispatch.fcgi}}} file must have executable permissions. 
 
+== Deploy using Passenger
+See [[Deploy on DreamHost]].
+
+== Deploy using Gunicorn and Nginx
+See [[Using Coldsweat with Gunicorn and Nginx]].
 
 
 
