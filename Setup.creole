@@ -1,9 +1,11 @@
 == Python version
-Python 2.6+ is required. Actually Coldsweat isn't compatible with Python 3.x. To see what's version of Python is installed in your system run Python with the -V option:
+Python 2.6.3+ is required. Actually Coldsweat isn't compatible with Python 3.x. To see what's version of Python is installed in your system run Python with the -V option:
 {{{
 $ python -V
-Python 2.6.1
+Python 2.6.3
 }}}
+
+Previous Python 2.6.1 and 2.6.2 releases generally work fine, except that they make Coldsweat to fail with an "internal server error" message while trying to subscribe feeds using the HTTPS protocol (see [[issue #36|https://github.com/passiomatic/coldsweat/issues/36]] for more information).
 
 == Install dependencies
 
