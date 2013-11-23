@@ -62,7 +62,7 @@ $ python sweat.py import -u johndoe subscriptions.xml
 
 Fo testing purposes there's a sample OPML file called {{{subscriptions.xml}}} under the {{{coldsweat/tests/}}} directory. To import it run: 
 {{{
-python sweat.py import coldsweat/tests/subscriptions.xml
+python sweat.py import coldsweat/tests/markup/subscriptions.xml
 }}}
 
 After the feeds have been imported you can start a refresh by running the //refresh// command:
