@@ -18,6 +18,7 @@ Coldsweat uses various third-party packages:
 * Tempita, HTML templating
 * [[Flup|https://pypi.python.org/pypi/flup]], FastCGI support (optional)
 * [[Mysql-python|https://pypi.python.org/pypi/MySQL-python]]  (optional)
+* [[psycopg2|https://pypi.python.org/pypi/psycopg2]]  (optional)
 
 If you don't have the Pip utility first install it with:
 {{{
