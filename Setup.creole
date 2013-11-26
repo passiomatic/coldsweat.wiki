@@ -53,12 +53,12 @@ $ python sweat.py setup -u johndoe
 == Import and fetch feeds
 The //import// command will load a given OPML file and assign it to the default user //coldsweat//:
 {{{
-$ python sweat.py import subscriptions.xml
+$ python sweat.py import /path/to/subscriptions.xml
 }}}
 
 The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds. Again, if you would like to assign imported feeds to a different user run the sweat utility with the -u option:
 {{{
-$ python sweat.py import -u johndoe subscriptions.xml
+$ python sweat.py import -u johndoe /path/to/subscriptions.xml
 }}}
 
 Fo testing purposes there's a sample OPML file called {{{subscriptions.xml}}} under the {{{coldsweat/tests/markup}}} directory. To import it run: 
