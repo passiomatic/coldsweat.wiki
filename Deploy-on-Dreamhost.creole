@@ -32,16 +32,15 @@ Where {{{username}}} is your Dreamhost user name.
 You can upload — or git clone — the Coldsweat files to your domain. You'll end up having something like this in the domain root directory:
 
 {{{
--rw-r--r--  1 username groupid  1097 Jul  2 11:24 LICENSE.md
+-rw-r--r--  1 username groupid  1097 Jul  2 11:24 LICENSE
 -rw-r--r--  1 username groupid  1448 Jul  2 11:24 README.md
 drwxr-xr-x  4 username groupid  4096 Jul  2 11:24 coldsweat
 drwxr-xr-x  2 username groupid   104 Jul  3 11:24 data
 drwxr-xr-x  2 username groupid    35 Jul  2 11:24 docs
 drwxr-xr-x  2 username groupid    45 Jul  2 11:24 etc
--rw-r--r--  1 username groupid   712 Jul  2 11:24 import_feeds.py
 -rw-r--r--  1 username groupid   617 Jul  2 11:24 passenger_wsgi.py
+-rw-r--r--  1 username groupid   712 Jul  2 11:24 sweat.py
 drwxr-xr-x  2 username groupid    35 Jul  2 11:13 public
--rwxr-xr-x  1 username groupid   363 Jul  3 11:24 refresh_feeds.py
 drwxr-xr-x  6 username groupid   131 Jul  2 11:24 static
 drwxrwxr-x  2 username groupid    32 Jul  2 11:29 tmp
 }}}
