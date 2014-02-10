@@ -1,7 +1,6 @@
 == iOS Reeder requests
 A collection of log dumps from iOS Reeder app. Mostly used to document which requests are more frequent and how Reeder use Fever API.
 
-
 === On Sync
 {{{
 NestedMultiDict([(u'api', u''), (u'unread_item_ids', u''), ('api_key', u'3e36e4f3f76197a30ff4eb0855b4b9dc')])
@@ -45,7 +44,3 @@ I don't think it's a good idea to let client to force a feed refresh on demand. 
 
 Currently Coldsweat offers a placeholder page while issuing a GET on Fever endpoint so that "server feed 
 refresh" request is simply ignored without throwing an error.
-
-
-== Coldsweat and Twitter
-See [[Coldsweat and Twitter integration]].
