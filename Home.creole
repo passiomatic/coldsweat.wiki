@@ -1,8 +1,10 @@
 Welcome to the Coldsweat wiki.
 
-* [[Setup]] 
-* [[Deploy on Dreamhost]]
-* [[Using Coldsweat with Nginx]]
-* [[Keyboard Shortcuts]]
+=== Start here
+* [[Setup]]
+* [[Deploy]]
+
+=== Developer notes
 * [[Fetcher Features]]
+* [[Keyboard Shortcuts]]
 * [[Developer Notes]]
