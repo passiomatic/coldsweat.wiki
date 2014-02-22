@@ -76,7 +76,7 @@ $ python sweat.py refresh
 You should use Cron or similar utilities to schedule refreshes on a regular basis.
 
 == Starting a local server
-Coldsweat includes an HTTP server to try out Coldsweat locally. Use the //serve// command to start the server on port 8080:
+Coldsweat includes an HTTP server to try it out locally. Use the //serve// command to start the server on port 8080:
 {{{
 $ python sweat.py serve
 Serving on http://localhost:8080
