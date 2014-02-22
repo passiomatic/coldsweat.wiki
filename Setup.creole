@@ -37,6 +37,8 @@ Copy or rename the sample configuration file:
 $ cp etc/config-sample etc/config 
 }}}
 
+You may want to take a look at `config` and tweak few options before proceed. 
+
 == Create the database
 Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like //setup//:  
 {{{
@@ -74,7 +76,7 @@ $ python sweat.py refresh
 You should use Cron or similar utilities to schedule refreshes on a regular basis.
 
 == Starting a local server
-The code in master branch now includes an HTTP server to try out Coldsweat locally. Use the //serve// command to start the server on port 8080:
+Coldsweat includes an HTTP server to try out Coldsweat locally. Use the //serve// command to start the server on port 8080:
 {{{
 $ python sweat.py serve
 Serving on http://localhost:8080
