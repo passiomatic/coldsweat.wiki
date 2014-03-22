@@ -10,6 +10,6 @@ Welcome to the Coldsweat wiki.
 * [[Coldsweat and Twitter integration]]
 * [[Coldsweat and iOS Reeder app]]
 
-== External resources
+=== External resources
 * [[Fever API documentation|http://www.feedafever.com/api]]
 * [[Open Reader API|http://rss-sync.github.io/Open-Reader-API/]]
