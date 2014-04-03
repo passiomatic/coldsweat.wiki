@@ -23,7 +23,7 @@ shift-o	navigation open subscription	opens the subscription or folder currently 
 == Acting on Items		
 **s**	toggle star	stars or un-stars the selected item
 
-v	view original	opens the original source for this article in a new window
+**v**	view original	opens the original source for this article in a new window
 
 **m**	mark as read/unread	switches the read status of the selected item
 
