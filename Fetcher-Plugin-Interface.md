@@ -5,12 +5,12 @@ Version 0.9.2 gained a fetcher plugin interface. A plugin can hook to one or mor
 * **fetch_done**(feeds) - Called immediately after fetcher has finished to perform a refresh. Note that `feeds` contains a list of all _enabled_ feeds, which may include feeds with zero subscriptions, feeds skipped due to the min_interval parameter, etc. 
 
 ### Hook a plugin function to an event
-Use the @event function decorator to hook to a particular fetcher event. 
-```
+Use the `@event` function decorator to hook to a particular fetcher event. 
+```python
 from coldsweat import *
 @event('entry_parsed')
 def entry_parsed(entry, parsed_entry):
     # Do your thing
 ```
 
-See plugins/scrubber.py for a complete plugin example.
+See `plugins/scrubber.py` for a complete plugin example.
