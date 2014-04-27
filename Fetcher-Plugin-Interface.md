@@ -13,4 +13,14 @@ def entry_parsed(entry, parsed_entry):
     # Do your thing
 ```
 
+### Activate a plugin
+Specify the plugins in the `load` parameter in the `plugin` section of your `etc/config` file. The code below loads two plugins `scrubber` and `foo` from the Coldsweat's `plugins` dir. Plugin files must be valid Python modules.
+```
+...
+[plugins]
+; Comma separated list of plugins to load
+load : scrubber, foo
+```
+
+### Example
 See `plugins/scrubber.py` for a complete plugin example.
