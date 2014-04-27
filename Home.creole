@@ -6,6 +6,7 @@ Welcome to the Coldsweat wiki.
 
 === Developer notes
 * [[Fetcher Features]]
+* [[Fetcher Plugin Interface]]
 * [[Keyboard Shortcuts]]
 * [[Coldsweat and Twitter integration]]
 * [[Coldsweat and iOS Reeder app]]
