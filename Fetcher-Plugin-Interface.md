@@ -7,7 +7,7 @@ Version 0.9.2 will add a fetcher plugin interface. A plugin can hook to one or m
 **Note**: currently `fetch_started` and `fetch_done` events are not triggered when a new feed is added (and hence fetched) with the web interface. This is a known issue and will be fixed before 0.9.2 ships.
 
 ### Hook a plugin function to an event
-Use the `@event` decorator to hook a function to a particular fetcher event. 
+Use the `@event` decorator to hook a function to a specific fetcher event. 
 ```python
 from coldsweat import *
 @event('entry_parsed')
