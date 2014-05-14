@@ -5,7 +5,7 @@ Luckily there's quite a lot of documentation on how to do it. In this document I
 == Installing your own version of Python
 This is not required anymore since in the past months DreamHost updated Python to version 2.6.x on its servers. 
 
-Still you will need to download and install the Coldsweat dependencies and it is probably easier to have them under the same ~/local directory. The procedure to install your own Python version is pretty straightforward and it's described in  [[Install Python 2.7 on DreamHost|http://www.ricksresources.com/2012/07/install-python-27-dreamhost/]] and in the [[DreamHost wiki itself|http://wiki.dreamhost.com/Python#Building_a_custom_version_of_Python]]. 
+Still you will need to download and install the Coldsweat dependencies and it is probably easier to have them under the same ~/local directory together with the Python interpreter. The procedure to install your own Python version is pretty straightforward and it's described in  [[Install Python 2.7 on DreamHost|http://www.ricksresources.com/2012/07/install-python-27-dreamhost/]] and in the [[DreamHost wiki itself|http://wiki.dreamhost.com/Python#Building_a_custom_version_of_Python]]. 
 
 Using Virtualenv is another option, but it is not required to run Coldsweat.
 
