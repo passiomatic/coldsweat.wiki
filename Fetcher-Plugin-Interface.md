@@ -4,8 +4,6 @@ Version 0.9.2 will add a fetcher plugin interface. A plugin can hook to one or m
 * **entry_parsed**(entry, parsed_entry) - Triggered after new feed entry has been parsed but not yet saved. `entry` is the Peewee object that will be saved into the database (see models' `Entry` class) while the `parsed_entry` is the entry as represented by Feedparser (see http://pythonhosted.org//feedparser/reference.html).
 * **fetch_done**(feeds) - Triggered immediately after fetcher has finished to perform a refresh. Note that `feeds` contains a list of all _enabled_ feeds, which may include feeds with zero subscriptions, feeds skipped due to the min_interval parameter, etc. 
 
-**Note**: currently `fetch_started` and `fetch_done` events are not triggered when a new feed is added (and hence fetched) with the web interface. This is a known issue and will be fixed before 0.9.2 ships.
-
 ### Hook a plugin function to an event
 Use the `@event` decorator to hook a function to a specific fetcher event. 
 ```python
