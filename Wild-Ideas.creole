@@ -7,3 +7,28 @@ By limiting the query within a given _timedelta_ we avoid to pick up old feeds n
 
 This fav feeds information would also be used in the web UI  to alter the presentation and present entries more or less aggressively depending of their group. 
 
+== Status log
+By adding a new feed status log we can effectively create a record of each feed health. A new database table would track the HTTP status returned by the feed server. 
+
+This way Coldsweat could be more precise when disabling a feed by sampling the frequency of the error. For example: if a feed returns 100 404/500 errors in a row, well, there's a good change that will be broken forever. 
+
+At database level something like this will suffice: 
+
+* id
+* feed_id
+* status
+* checked_on
+
+Then the current `error_count` field would be replaced by: 
+
+```
+select count(error_count) from status where feed_id = $id
+```
+
+Similarly the `last_checked_on` field would be replaced by:
+
+```
+select checked_on from status where feed_id = $id order by checked_on desc limit 1
+```
+
+Obviously these would be aggregated so we don't run N queries for N feeds. 
