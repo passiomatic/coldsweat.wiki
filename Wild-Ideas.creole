@@ -1,0 +1,9 @@
+Random and wild ideas for Coldsweat.
+
+== Fav feeds
+Make a query with all the feeds that have N saved entries in the last N days. This would be a good measure to figure out a sort of favorite feeds. 
+
+By limiting the query within a given _timedelta_ we avoid to pick up old feeds no longer followed regularly.
+
+This fav feeds information would also be used in the web UI  to alter the presentation and present entries more or less aggressively depending of their group. 
+
