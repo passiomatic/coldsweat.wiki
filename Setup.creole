@@ -50,6 +50,10 @@ By default the script will create the {{{data/coldsweat.db}}} file using Sqlite 
 If you would like use a different user run the sweat utility with the -u option:
 {{{
 $ python sweat.py setup -u johndoe
+Enter e-mail for user johndoe (hit enter to leave blank): john.d@example.com
+Enter password for user johndoe: 
+Enter password (again): 
+Setup for user johndoe completed.
 }}}
 
 == Import and fetch feeds
