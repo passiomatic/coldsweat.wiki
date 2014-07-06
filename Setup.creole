@@ -45,7 +45,7 @@ Several Coldsweat features can be accessed via the sweat command-line utility. T
 $ python sweat.py setup
 }}}
 
-By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. A default user named //coldsweat// will also be created and you will be asked for a password. 
+By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. A default user named //coldsweat// will also be created and you will be asked for an e-mail and a password. 
 
 If you would like use a different user run the sweat utility with the -u option:
 {{{
