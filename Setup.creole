@@ -67,16 +67,11 @@ The subscriptions file has the same format produced by the Takeout procedure whi
 $ python sweat.py import -u johndoe /path/to/subscriptions.xml
 }}}
 
-Fo testing purposes there's a sample OPML file called {{{subscriptions.xml}}} under the {{{coldsweat/tests/markup}}} directory. To import it run: 
+Fo testing purposes there's a sample OPML file called {{{subscriptions.xml}}} under the {{{coldsweat/tests/markup}}} directory. To import it and fetch feeds automatically run: 
 {{{
 python sweat.py import coldsweat/tests/markup/subscriptions.xml
 }}}
 
-After the feeds have been imported you can start a refresh by running the //refresh// command:
-{{{
-$ python sweat.py refresh
-}}}
- 
 You should use Cron or similar utilities to schedule refreshes on a regular basis.
 
 == Starting a local server
