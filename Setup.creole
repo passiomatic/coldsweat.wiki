@@ -1,4 +1,4 @@
-First, download or clone the repository into your installation directory. 
+First, download Coldsweat or clone the repository into your installation directory. 
 
 == Python version
 Python 2.6.3+ is required. Actually Coldsweat isn't compatible with Python 3.x. To see what's version of Python is installed in your system run Python with the -V option:
