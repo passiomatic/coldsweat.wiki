@@ -57,7 +57,7 @@ Enter password for user johndoe:
 Enter password (again): 
 Setup for user johndoe completed.
 }}}
-You can use the //setup// command to create as many users you like for a single Coldsweat installation. 
+You can run again the //setup// command to create as many users you like. 
 
 == Import and fetch feeds
 The //import// command will load a given OPML file and assign it to the default user //coldsweat//:
@@ -90,25 +90,6 @@ Coldsweat includes an HTTP server to try it out locally. Use the //serve// comma
 $ python sweat.py serve
 Serving on http://localhost:8080
 ^CInterrupted by user
-}}}
-
-== Hacking user accounts
-Currectly Coldsweat doesn't allow to edit user accounts. If you are technically inclined you can change the users information by altering the //users// database table or via the Python interpreter. 
-
-For example this snippet will change the johndoe's password to "secret":
-
-{{{
-$ python
-Python 2.6.1 (r261:67515, Jun 24 2010, 21:47:49) 
-[GCC 4.2.1 (Apple Inc. build 5646)] on darwin
-Type "help", "copyright", "credits" or "license" for more information.
->>> from coldsweat.models import * 
->>> connect()
->>> u = User.get(User.username=='johndoe')
->>> u.password = 'secret'
->>> u.api_key = User.make_api_key(u.username, u.password)
->>> u.save()
->>> ^D
 }}}
 
 == Deploy
