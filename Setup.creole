@@ -1,3 +1,5 @@
+First, download or clone the repository into your installation directory. 
+
 == Python version
 Python 2.6.3+ is required. Actually Coldsweat isn't compatible with Python 3.x. To see what's version of Python is installed in your system run Python with the -V option:
 {{{
@@ -12,11 +14,11 @@ Previous Python 2.6.1 and 2.6.2 releases generally work fine, except that they m
 Coldsweat uses various third-party packages:
 
 * Feedparser
-* Peewee, an object-relational mapper 
+* Peewee 
 * Requests
 * WebOb
-* Tempita, HTML templating
-* [[Flup|https://pypi.python.org/pypi/flup]], FastCGI support (optional)
+* Tempita
+* [[Flup|https://pypi.python.org/pypi/flup]], for FastCGI support (optional)
 * [[Mysql-python|https://pypi.python.org/pypi/MySQL-python]], for MySQL suppport  (optional)
 * [[psycopg2|https://pypi.python.org/pypi/psycopg2]], for PostgreSQL suppport  (optional)
 
@@ -37,7 +39,7 @@ Copy or rename the sample configuration file:
 $ cp etc/config-sample etc/config 
 }}}
 
-You may want to take a look at `config` and tweak few options before proceed. 
+You may want to take a look at {{{config}}} and tweak few options before proceed. 
 
 == Create the database
 Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like //setup//:  
@@ -55,7 +57,7 @@ Enter password for user johndoe:
 Enter password (again): 
 Setup for user johndoe completed.
 }}}
-You can use the _setup_ command to create as many users you like for a single Coldsweat installation. 
+You can use the //setup// command to create as many users you like for a single Coldsweat installation. 
 
 == Import and fetch feeds
 The //import// command will load a given OPML file and assign it to the default user //coldsweat//:
