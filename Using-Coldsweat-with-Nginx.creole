@@ -18,7 +18,7 @@ if __name__ == '__main__':
     WSGIServer(setup_app(),bindAddress='/tmp/coldsweat-fcgi.sock').run()
 ```
 
-Then, to have Coldsweat working behind NGinx at "/" (e.g. http://myhost.example.com/) you change the `nginx.conf` file entries like this:
+Then, to have Coldsweat working behind NGinx at "/" (e.g. http://myhost.example.com/) you change the {{{nginx.conf}}} file entries like this:
 
 ```
 location / {
@@ -34,7 +34,7 @@ location /static/ {
 }
 ```
 
-Then in `etc/config` file you set the `static_url` setting to:
+Then in {{{etc/config}} file you set the {{{static_url}}} setting to:
 
 ```
 static_url: /static
