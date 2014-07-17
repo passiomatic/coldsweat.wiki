@@ -46,4 +46,5 @@ As usual the {{{dispatch.fcgi}}} file must have executable permissions.
 See [[Deploy on DreamHost]].
 
 == Deploy using Gunicorn and Nginx
-See [[Using Coldsweat with Gunicorn and Nginx]].
+* See [[Using Coldsweat with Nginx]]
+* See [[Using Coldsweat with Gunicorn and Nginx]]
