@@ -34,7 +34,7 @@ location /static/ {
 }
 ```
 
-Then in {{{etc/config}} file you set the {{{static_url}}} setting to:
+Then in {{{etc/config}}} file you set the {{{static_url}}} setting to:
 
 ```
 static_url: /static
