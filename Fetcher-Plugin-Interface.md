@@ -28,7 +28,7 @@ Specify the plugins to activate in the `load` parameter in the `plugin` section 
 ; Comma separated list of plugins to load
 load : scrubber, foo
 ```
-Note that the order used to list plugins is significant. Coldsweat will pass fetcher events to plugins following the declaration order. So, for example, if `scrubber` alters an `entry` object `foo` will receive the same altered version of the entry.
+Note that the order used to list plugins is significant. Coldsweat will pass fetcher events to plugins following the declaration order. So, for example, if `scrubber` alters an `entry` object `foo` will receive the altered version of the entry.
 
 ### Example
 See `plugins/scrubber.py` for a complete plugin example.
