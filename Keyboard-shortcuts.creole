@@ -13,7 +13,7 @@ shift-n/p	navigation down/up	selects the next/previous subscription or folder in
 
 shift-x	navigation expand/collapse	expands or collapses a folder selected in the navigation
 
-**o**	open/close item	in list view, expands or collapses the selected item
+o	open/close item	in list view, expands or collapses the selected item
 
 enter	open/close item	in list view, expands or collapses the selected item
 
