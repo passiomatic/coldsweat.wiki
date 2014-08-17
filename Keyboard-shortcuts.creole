@@ -3,7 +3,7 @@ To maintain familiarity let's copy Google Reader shortcuts as much as possible, 
 You can find planned Reader-like shortcuts below. Items in **bold** are already implemented in the new UI branch.
 
 == Navigation		
-**j/k**	item down/up	selects the next/previous item in the list
+j/**k**	item down/up	selects the previous/next item in the list
 
 space/shift-space	page down/up	moves the page down/up
 
