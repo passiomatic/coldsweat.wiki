@@ -41,7 +41,7 @@ Reeder has an option to force a "server feed refresh" just before syncing, it pr
 curl -L -s http://yourdomain.com/fever/?refresh
 }}}
 
-The bit above has been copied from [[this Bioneural.net post|http://bioneural.net/2013/04/03/replacing-google-reader-with-fever/]]. 
+The bit above has been copied from [[this Bioneural.net post|http://koru.synology.me/2013/04/03/replacing-google-reader-with-fever/]]. 
 
 I don't think it's a good idea to let client to force a feed refresh on demand. Feed refresh is potentially a slow and long operation and locks database — at least when using SQLite.
 
