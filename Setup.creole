@@ -92,7 +92,7 @@ Serving on http://localhost:8080
 ^CInterrupted by user
 }}}
 
-If you need to specify a different port number use the -p option: 
+If you would like to use a different port number specify it with the -p option: 
 {{{
 $ python sweat.py serve -p 3333
 Serving on http://localhost:3333
