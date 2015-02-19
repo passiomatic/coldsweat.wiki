@@ -92,6 +92,12 @@ Serving on http://localhost:8080
 ^CInterrupted by user
 }}}
 
+If you need to specify a different port number use the -p option: 
+{{{
+$ python sweat.py serve -p 3333
+Serving on http://localhost:3333
+}}}
+
 == Deploy
 Once you have a working Coldsweat installation you are ready to [[deploy it|Deploy]].
 
