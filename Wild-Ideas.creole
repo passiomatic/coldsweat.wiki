@@ -1,5 +1,10 @@
 Random and wild ideas for Coldsweat.
 
+== Muted feeds
+It would be cool to have a way to "mute" a feed to avoid its entries to appear in the unread lists. Feeds like "Dribbble popular" are nice to have but they clutter the unread views (too many posted entries). The idea is to still fetch the feed but show its entries only in the single feed view. 
+
+One can mute a feed right when it is added to Coldsweat (in the //Subscribe// modal dialog) or in the //About// modal dialog. 
+
 == Fav feeds
 Make a query with all the feeds that have N saved entries in the last N days. This would be a good measure to figure out a sort of favorite feeds. 
 
