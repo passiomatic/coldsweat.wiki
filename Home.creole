@@ -3,6 +3,7 @@ Welcome to the Coldsweat wiki.
 === Start here
 * [[Setup]]
 * [[Deploy]]
+* [[Fever Clients Configuration]]
 
 === Developer notes
 * [[Fetcher Features]]
