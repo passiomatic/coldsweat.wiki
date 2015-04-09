@@ -7,7 +7,7 @@ Triggered immediately after a feed refresh is started. A plugin can use this eve
 Triggered after a new feed entry has been parsed but not yet saved. `entry` is the Peewee object that will be saved into the database (see models' `Entry` class) while the `parsed_entry` is the entry as returned by Feedparser (see [reference](http://pythonhosted.org//feedparser/reference.html)).
 
 ### fetch_done(feeds)
-Triggered immediately after fetcher has finished to perform a refresh. Note that `feeds` contains a list of all _enabled_ feeds, which may include feeds with zero subscriptions, feeds skipped due to the `min_interval` parameter, etc. This is shortcoming that may be fixed in the future. An ideal scenario would be that the `feeds` list contains only the feeds that has been fetched _and_ updated in the last refresh.
+Triggered immediately after fetcher has finished to perform a refresh. Note that `feeds` contains a list of all _enabled_ feeds, which may include feeds with zero subscriptions, feeds skipped due to the `min_interval` parameter, etc. This shortcoming may be fixed in the future. An ideal scenario would be that the `feeds` list contains only the feeds that has been fetched _and_ updated in the last refresh.
 
 **Please note**: when a plugin has state - e.g. a module-level variable that gets modified in entry_parsed - those modifications will not be visible in the _fetch_done_ handler if multiprocessing is turned on (the default).
 
