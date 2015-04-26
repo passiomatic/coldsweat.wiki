@@ -1,7 +1,9 @@
 First, download Coldsweat or clone the repository into your installation directory. 
 
 == Python version
-Starting version 0.9.5 Python 2.7.x is required. Actually Coldsweat isn't compatible with Python 3.x. To see what's version of Python is installed in your system run Python with the -V option:
+Starting version 0.9.5 Python 2.7.x is required. 
+
+Actually Coldsweat isn't compatible with Python 3.x. To see what's version of Python is installed in your system run Python with the -V option:
 {{{
 $ python -V
 Python 2.7.6
@@ -50,7 +52,7 @@ By default the script will create the {{{data/coldsweat.db}}} file using Sqlite 
 If you would like to use a different username run the sweat utility with the -u option:
 {{{
 $ python sweat.py setup -u johndoe
-Enter e-mail for user johndoe (hit enter to leave blank): john.d@example.com
+Enter e-mail for user coldsweat (needed for Fever sync, hit enter to leave blank): john.d@example.com
 Enter password for user johndoe: 
 Enter password (again): 
 Setup for user johndoe completed.
@@ -70,14 +72,19 @@ Again, if you would like to assign imported feeds to a different user run the sw
 $ python sweat.py import -u johndoe /path/to/subscriptions.xml
 }}}
 
-For testing purposes there's a sample OPML file called {{{coldsweat/tests/markup/subscriptions.xml}}}. To import it and fetch feeds automatically run: 
+For testing purposes there's a sample OPML file called {{{coldsweat/tests/markup/subscriptions.xml}}}. To import it run: 
 {{{
 $ python sweat.py import coldsweat/tests/markup/subscriptions.xml
 }}}
 
-To start a feed refresh manually run: 
+To fetch feeds automatically after import add the {{{-f}}} option:
 {{{
-$ python sweat.py refresh
+$ python sweat.py import -f coldsweat/tests/markup/subscriptions.xml
+}}}
+
+To start a feed fetch manually run: 
+{{{
+$ python sweat.py fetch
 }}}
 
 You should use Cron or similar utilities to schedule refreshes on a regular basis.
@@ -90,7 +97,7 @@ Serving on http://localhost:8080
 ^CInterrupted by user
 }}}
 
-If you would like to use a different port number specify it with the -p option: 
+If you would like to use a different port number specify it with the {{{-p}}} option: 
 {{{
 $ python sweat.py serve -p 3333
 Serving on http://localhost:3333
@@ -98,7 +105,6 @@ Serving on http://localhost:3333
 
 == Deploy
 Once you have a working Coldsweat installation you are ready to [[deploy it|Deploy]].
-
 
 
 
