@@ -22,6 +22,8 @@ Coldsweat uses various third-party packages:
 * [[Mysql-python|https://pypi.python.org/pypi/MySQL-python]], for MySQL suppport  (optional)
 * [[psycopg2|https://pypi.python.org/pypi/psycopg2]], for PostgreSQL suppport  (optional)
 
+**Note**: you can use [[PyMySQL:https://pypi.python.org/pypi/PyMySQL]] instead of MySQL-python if you have trouble installing the latter.
+
 If you don't have the Pip utility first install it with:
 {{{
 $ easy_install pip
