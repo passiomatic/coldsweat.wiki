@@ -14,7 +14,7 @@ Triggered immediately after fetcher has finished to perform a refresh. Note that
 ### Hook a plugin function to an event
 Use the `@event` decorator to hook a function to a specific fetcher event. 
 ```python
-from coldsweat import *
+from coldsweat.plugins import *
 @event('entry_parsed')
 def entry_parsed_handler(entry, parsed_entry):
     # Do your thing
