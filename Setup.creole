@@ -26,13 +26,13 @@ Coldsweat uses various third-party packages:
 
 If you don't have the Pip utility first install it with:
 {{{
-$ easy_install pip
+$ [sudo] easy_install pip
 }}}
 
 Then change to the directory where you installed Coldsweat and install all the mandatory dependencies:
 {{{
 $ cd /path/to/coldsweat
-$ pip install -r requirements.txt
+$ [sudo] pip install -r requirements.txt
 }}}
 
 == Create the etc/config file
