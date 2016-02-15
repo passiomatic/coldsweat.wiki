@@ -1,5 +1,3 @@
-First, download Coldsweat or clone the repository into your installation directory. 
-
 == Python version
 Starting version 0.9.5 Python 2.7.x is required. 
 
@@ -9,51 +7,50 @@ $ python -V
 Python 2.7.6
 }}}
 
-== Install dependencies
-
-Coldsweat uses various third-party packages:
-
-* Feedparser
-* Peewee 
-* Requests
-* WebOb
-* Tempita
-* [[Flup|https://pypi.python.org/pypi/flup]], for FastCGI support (optional)
-* [[Mysql-python|https://pypi.python.org/pypi/MySQL-python]], for MySQL suppport  (optional)
-* [[psycopg2|https://pypi.python.org/pypi/psycopg2]], for PostgreSQL suppport  (optional)
-
-**Note**: you can use [[PyMySQL|https://pypi.python.org/pypi/PyMySQL]] instead of MySQL-python if you have trouble installing the latter.
+== Installation
+Coldsweat is installed as a Python package, usually installed using pip.
 
 If you don't have the Pip utility first install it with:
 {{{
 $ [sudo] easy_install pip
 }}}
 
-Then change to the directory where you installed Coldsweat and install all the mandatory dependencies:
+Then you can install Coldsweat:
 {{{
-$ cd /path/to/coldsweat
-$ [sudo] pip install -r requirements.txt
+$ [sudo] pip install git+git://github.com/passiomatic/coldsweat.git@0.9.6-wip
 }}}
+
+=== Optional dependencies
+There are other dependencies you may want to install depending on how you'll deploy Coldsweat; for example, using a database besides sqlite requires installing another dependency.
+
+* [[Flup|https://pypi.python.org/pypi/flup]], for FastCGI support
+* [[Mysql-python|https://pypi.python.org/pypi/MySQL-python]], for MySQL suppport
+* [[psycopg2|https://pypi.python.org/pypi/psycopg2]], for PostgreSQL suppport
+
+**Note**: you can use [[PyMySQL|https://pypi.python.org/pypi/PyMySQL]] instead of MySQL-python if you have trouble installing the latter.
 
 == Create the etc/config file
-Copy or rename the sample configuration file:
+Next up, Coldsweat needs a configuration file. A minimal example could look like:
 {{{
-$ cp etc/config-sample etc/config 
+[database]
+connection_url: sqlite:///data/coldsweat.db
 }}}
 
-You may want to take a look at {{{config}}} and tweak few options before proceed. 
+Create your configuration file at {{{etc/config}}}.
+
+For more information about what can be set from the configuration file, check out [[the sample config|https://github.com/passiomatic/coldsweat/blob/master/etc/config-sample]].
 
 == Create the database
 Several Coldsweat features can be accessed via the sweat command-line utility. There are a number of available commands, like //setup//:  
 {{{
-$ python sweat.py setup
+$ sweat setup
 }}}
 
 By default the script will create the {{{data/coldsweat.db}}} file using Sqlite as database engine. A default user named //coldsweat// will also be created and you will be asked for an e-mail and a password. 
 
 If you would like to use a different username run the sweat utility with the -u option:
 {{{
-$ python sweat.py setup -u johndoe
+$ sweat setup -u johndoe
 Enter e-mail for user coldsweat (needed for Fever sync, hit enter to leave blank): john.d@example.com
 Enter password for user johndoe: 
 Enter password (again): 
@@ -64,29 +61,26 @@ You can run again the //setup// command to create as many users you like.
 == Import and fetch feeds
 The //import// command will load a given OPML file and assign it to the default user //coldsweat//:
 {{{
-$ python sweat.py import /path/to/subscriptions.xml
+$ sweat import /path/to/subscriptions.xml
 }}}
 
 The subscriptions file has the same format produced by the Takeout procedure while exporting your Google Reader feeds. 
 
 Again, if you would like to assign imported feeds to a different user run the sweat utility with the -u option:
 {{{
-$ python sweat.py import -u johndoe /path/to/subscriptions.xml
+$ sweat import -u johndoe /path/to/subscriptions.xml
 }}}
 
-For testing purposes there's a sample OPML file called {{{coldsweat/tests/markup/subscriptions.xml}}}. To import it run: 
-{{{
-$ python sweat.py import coldsweat/tests/markup/subscriptions.xml
-}}}
+For testing purposes, you could use [[Coldsweat's sample OPML file|https://github.com/passiomatic/coldsweat/blob/master/coldsweat/tests/markup/subscriptions.xml]].
 
 To fetch feeds automatically after import add the {{{-f}}} option:
 {{{
-$ python sweat.py import -f coldsweat/tests/markup/subscriptions.xml
+$ sweat import -f /path/to/subscriptions.xml
 }}}
 
 To start a feed fetch manually run: 
 {{{
-$ python sweat.py fetch
+$ sweat fetch
 }}}
 
 You should use Cron or similar utilities to schedule refreshes on a regular basis.
@@ -94,14 +88,14 @@ You should use Cron or similar utilities to schedule refreshes on a regular basi
 == Starting a local server
 Coldsweat includes an HTTP server to try it out locally. Use the //serve// command to start the server on port 8080:
 {{{
-$ python sweat.py serve
+$ sweat serve
 Serving on http://localhost:8080
 ^CInterrupted by user
 }}}
 
 If you would like to use a different port number specify it with the {{{-p}}} option: 
 {{{
-$ python sweat.py serve -p 3333
+$ sweat serve -p 3333
 Serving on http://localhost:3333
 }}}
 
