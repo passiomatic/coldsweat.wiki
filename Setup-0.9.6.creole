@@ -58,6 +58,13 @@ Setup for user johndoe completed.
 }}}
 You can run again the //setup// command to create as many users you like. 
 
+If you forget your password run setup again with the -w (--password) option to reset it:
+{{{
+$ sweat.py setup -w -u coldsweat
+Reset password for user coldsweat: 
+Enter password (again): 
+}}}
+
 == Import and fetch feeds
 The //import// command will load a given OPML file and assign it to the default user //coldsweat//:
 {{{
@@ -101,6 +108,5 @@ Serving on http://localhost:3333
 
 == Deploy
 Once you have a working Coldsweat installation you are ready to [[deploy it|Deploy]].
-
 
 
