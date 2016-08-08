@@ -54,7 +54,7 @@ By default the script will create the {{{data/coldsweat.db}}} file using Sqlite 
 If you would like to use a different username run the sweat utility with the -u option:
 {{{
 $ python sweat.py setup -u johndoe
-Enter e-mail for user coldsweat (needed for Fever sync, hit enter to leave blank): john.d@example.com
+Enter e-mail for user johndoe (needed for Fever sync, hit enter to leave blank): john.d@example.com
 Enter password for user johndoe: 
 Enter password (again): 
 Setup for user johndoe completed.
