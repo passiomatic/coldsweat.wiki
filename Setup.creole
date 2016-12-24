@@ -9,7 +9,7 @@ $ python -V
 Python 2.7.9
 }}}
 
-**Please note**: feeds using HTTPS protocol are best handled using a _recent_ version of Python 2.7.x. I've tested them against 2.7.9 on OS X and they work well, but I've found issues on a deploy machine using 2.7.3.
+**Please note**: feeds using HTTPS protocol are best handled using a //recent// version of Python 2.7.x. I've tested them against 2.7.9 on OS X and they work well, but I've found issues on a deploy machine using 2.7.3.
 
 == Install dependencies
 
