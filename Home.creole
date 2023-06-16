@@ -6,8 +6,8 @@ Welcome to the Coldsweat wiki.
 * [[Fever Clients Configuration]]
 
 === Developer notes
+* [[Contributing]]
 * [[Fetcher Features]]
-* [[Fetcher Plugin Interface]]
 * [[Keyboard Shortcuts]]
 * [[Coldsweat and Twitter integration]]
 * [[Coldsweat and iOS Reeder app]]
