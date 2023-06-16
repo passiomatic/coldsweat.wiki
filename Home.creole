@@ -14,5 +14,5 @@ Welcome to the Coldsweat wiki.
 * [[Wild Ideas]]
 === External resources
 * [[Fever API documentation|http://www.feedafever.com/api]]
-* [[Open Reader API|http://rss-sync.github.io/Open-Reader-API/]]
+* [[Fresh RSS API|https://freshrss.github.io/FreshRSS/en/developers/06_Fever_API.html]]
 * [[Brian’s Stupid Feed Tricks|http://inessential.com/2013/03/18/brians_stupid_feed_tricks]]
