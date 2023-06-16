@@ -11,7 +11,6 @@ Welcome to the Coldsweat wiki.
 * [[Keyboard Shortcuts]]
 * [[Coldsweat and Twitter integration]]
 * [[Coldsweat and iOS Reeder app]]
-* [[Running tests]]
 * [[Wild Ideas]]
 === External resources
 * [[Fever API documentation|http://www.feedafever.com/api]]
