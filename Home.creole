@@ -13,6 +13,7 @@ Welcome to the Coldsweat wiki.
 * [[Coldsweat and iOS Reeder app]]
 * [[Wild Ideas]]
 === External resources
+* [[RSS Board|https://www.rssboard.org]] - RSS specification and best practices
 * [[Fever API documentation|http://www.feedafever.com/api]]
 * [[Fresh RSS API|https://freshrss.github.io/FreshRSS/en/developers/06_Fever_API.html]]
 * [[Brian’s Stupid Feed Tricks|http://inessential.com/2013/03/18/brians_stupid_feed_tricks]]
