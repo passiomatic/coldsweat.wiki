@@ -1,8 +1,8 @@
 Welcome to the Coldsweat wiki.
 
 === Start here
-* [[Setup]]
-* [[Deploy]]
+* [[Setup]] (outdated)
+* [[Deploy]]  (outdated)
 * [[Fever Clients Configuration]]
 
 === Developer notes
