@@ -1,3 +1,5 @@
+Given the horrible status on Twitter in 2023 and its capricious new owner I don't intend to purse integration any further. 
+
 == Tweet this post
 One obvious integration is to be able to tweet a given post from the article panel. This is pretty simple by using one of the many Twitter wrappers out there, like [[pyhton-twitter|http://code.google.com/p/python-twitter/]] or [[TweetPony|https://github.com/Mezgrman/TweetPony]]. This feature is scheduled in a future release. 
 
