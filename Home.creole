@@ -15,5 +15,6 @@ Welcome to the Coldsweat wiki.
 === External resources
 * [[RSS Board|https://www.rssboard.org]] - RSS specification and best practices
 * [[Fever API documentation|http://www.feedafever.com/api]]
+* [[Fever API implementation notes|https://thearsse.com/manual/en/Supported_Protocols/Fever.html]]
 * [[Fresh RSS API|http://freshrss.github.io/FreshRSS/en/developers/06_GoogleReader_API.html]]
 * [[Brian’s Stupid Feed Tricks|http://inessential.com/2013/03/18/brians_stupid_feed_tricks]]
