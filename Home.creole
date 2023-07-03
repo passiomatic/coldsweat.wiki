@@ -9,7 +9,6 @@ Welcome to the Coldsweat wiki.
 * [[Contributing]]
 * [[Fetcher Features]]
 * [[Keyboard Shortcuts]]
-* [[Coldsweat and Twitter integration]]
 * [[Coldsweat and iOS Reeder app]]
 * [[Wild Ideas]]
 === External resources
