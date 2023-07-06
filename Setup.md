@@ -21,7 +21,7 @@ The `config.toml` file is loaded from the Flask `instance_path`, which for an in
 
 ```
 $PREFIX/lib/pythonX.Y/site-packages/coldsweat
-$PREFIX/var/myapp-instance
+$PREFIX/var/coldsweat-instance
 ``` 
 
 Where `$PREFIX` is the prefix of your Python installation. This can be `/usr` or the path to your virtualenv. You can print the value of sys.prefix to see what the prefix is set to. 
