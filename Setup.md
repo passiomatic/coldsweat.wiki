@@ -9,7 +9,7 @@ Coldsweat to run needs two information:
 
 Such information can be specified in two ways. 
 
-## 1. Using a configuration file 
+### 1. Using a configuration file 
 By adding a `config.toml` file, using the [[TOML format|https://toml.io/en/]]. This boils down to write a series of key-value pairs like the example below:
 
 ```
@@ -17,7 +17,7 @@ DATABASE_URL="mysql://username:password@example.com:3306/coldsweat"
 SECRET_KEY="192b9bdd22ab9ed4d12e236c78afcb9a393ec15f71bbf5dc987d54727823bcbf"
 ```
 
-## 2. Using environment variables 
+### 2. Using environment variables 
 
 Another approach is using environment variables and assign their values to names prefixed by `FLASK_`:
 ```
