@@ -17,17 +17,25 @@ DATABASE_URL="mysql://username:password@example.com:3306/coldsweat"
 SECRET_KEY="192b9bdd22ab9ed4d12e236c78afcb9a393ec15f71bbf5dc987d54727823bcbf"
 ```
 
+The `config.toml` file is loaded from the Flask `instance_path`, which for an installed package are either:
+
+```
+$PREFIX/lib/pythonX.Y/site-packages/coldsweat
+$PREFIX/var/myapp-instance
+``` 
+
+Where `$PREFIX` is the prefix of your Python installation. This can be `/usr` or the path to your virtualenv. You can print the value of sys.prefix to see what the prefix is set to. 
+
+See Flask [[documentation on instance folders|https://flask.palletsprojects.com/en/2.3.x/config/#instance-folders]] for more info.
+
 ### 2. Using environment variables 
 
 Another approach is using environment variables and assign their values to names prefixed by `FLASK_`:
+
 ```
 export FLASK_DATABASE_URL="mysql://username:password@example.com:3306/coldsweat"
 export FLASK_SECRET_KEY="192b9bdd22ab9ed4d12e236c78afcb9a393ec15f71bbf5dc987d54727823bcbf"
 ```
-
-
-
-
 
 
 ## Deploy
