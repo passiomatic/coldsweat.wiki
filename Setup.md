@@ -1,4 +1,4 @@
-First, install Coldsweat with `pip` or clone the repository into your installation directory, like explained in the main Readme file.
+First, install Coldsweat with `pip` like explained in the main Readme file or clone the repository into your installation directory.
 
 ## Configuration settings
 
