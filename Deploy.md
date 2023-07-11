@@ -1,12 +1,8 @@
-There are several ways to deploy Coldsweat on a "production" server.
+## Pick your deploy method
 
+Given that Coldsweat is a Flask application we can leverage the aboundance of documentation available. Please see Flask [[Deploying to Production|https://flask.palletsprojects.com/en/2.1.x/deploying/]] page to pick your deploy solution of choice.
 
-## Deploy using Gunicorn and Nginx
-* See [[Using Coldsweat with Nginx]]
-* See [[Using Coldsweat with Gunicorn and Nginx]]
-
-## Deploy using Passenger
-See [[Deploy on DreamHost]]
+Personally I'm using Coldsweat of a shared server on Dreamhost and I've documented the whole setup in the [[Deploy on DreamHost]] page. 
 
 ## Offloading static assets
 
@@ -27,4 +23,4 @@ Or by adding `CDN_DOMAIN` to Coldsweat `config.toml` file:
 CDN_DOMAIN="cdn.example.com"
 ```
 
-See [[Static Asset URLs|https://github.com/paylogic/flask-cdn#static-asset-urls]] for more information.
+See Flask-CDN [[Static Asset URLs|https://github.com/paylogic/flask-cdn#static-asset-urls]] for more information.
