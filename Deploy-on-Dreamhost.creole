@@ -1,3 +1,5 @@
+**Note**: This needs an update using newer Coldsweat 0.10 version.
+
 After various attempts I've found out that the preferred method to deploy Coldsweat on the shared-hosting provider DreamHost is the so-called Passenger solution.
 
 Luckily there's quite a lot of documentation on how to do it. In this document I'll go through the most important steps and give some pointers to let you explore the matter further.
