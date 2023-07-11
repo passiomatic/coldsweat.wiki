@@ -39,7 +39,7 @@ export FLASK_SECRET_KEY="192b9bdd22ab9ed4d12e236c78afcb9a393ec15f71bbf5dc987d547
 
 ### How configuration settings are resolved 
 
-In the current implementation `config.toml` file is checked first, then if it cannot be found the environment variables are looked up. Finally if a `DATABASE_URL` setting cannot be found Coldsweat will create a sqlite database into Flask `app.instance_path` directory.
+In the current implementation `config.toml` file is checked first, then if it cannot be found the environment variables are looked up. Finally if a `DATABASE_URL` setting cannot be found Coldsweat creates a sqlite database into Flask `app.instance_path` directory and uses a weak `SECRET_KEY` solely to get you started.
 
 The last step is like that to make development easier: when you checkout the repo the default database will be created in the `instance` directory next to the `coldsweat` package.
 
