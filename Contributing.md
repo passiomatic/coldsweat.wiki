@@ -20,6 +20,12 @@ The next step is to create a sample user named `alice@example.com`, with passwor
 
 `make setup`
 
+For the web UI to work the SCSS/JS assets need to be compiled first. We use Parcel to build the files. Install `node` and `npm` and then run: 
+
+`npm ci && make build-assets` 
+
+This will put `app.css` and `app.js` into the `static` folder. 
+
 Finally, run the Flask development web server to access the web UI:
 
 `make run-debug`
