@@ -2,8 +2,6 @@
 
 Given that Coldsweat is a Flask application we can leverage the aboundance of documentation available. Please see Flask [[Deploying to Production|https://flask.palletsprojects.com/en/2.1.x/deploying/]] page to pick your deploy solution of choice.
 
-Personally I'm using Coldsweat of a shared server on Dreamhost and I've documented the whole setup in the [[Deploy on DreamHost]] page. 
-
 ## Loading static assets
 
 When using the default development web server, Coldsweat serves all static assets needed to run the web UI: CSS styles, JavaScript code, and images. This is convenient while writing software because developer keeps changing these file and she wants to see the changes to happen immediately.
