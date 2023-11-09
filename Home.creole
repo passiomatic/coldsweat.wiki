@@ -8,7 +8,6 @@ Welcome to the Coldsweat wiki.
 === Developer notes
 * [[Contributing]]
 * [[Fetcher Features]]
-* [[Keyboard Shortcuts]]
 * [[Coldsweat and iOS Reeder app]]
 * [[Wild Ideas]]
 === External resources
