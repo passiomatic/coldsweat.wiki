@@ -7,7 +7,7 @@ All the software used are macOS and iOS applications. The current list is:
 * ReadKit (macOS)
 * Reeder (iOS)
 
-# Auth
+## Auth
 
 TODO 
 
