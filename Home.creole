@@ -9,6 +9,7 @@ Welcome to the Coldsweat wiki.
 * [[Contributing]]
 * [[Fetcher Features]]
 * [[Coldsweat and iOS Reeder app]]
+* [[FreshRSS implementation notes]]
 * [[Wild Ideas]]
 === External resources
 * [[RSS Board|https://www.rssboard.org]] - RSS specification and best practices
