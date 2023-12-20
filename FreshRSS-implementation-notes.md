@@ -1,3 +1,6 @@
+## Status 
+
+_The Google Reader/FreshRSS API support is currently under development on the `greader` branch._
 
 ## Tested clients
 
